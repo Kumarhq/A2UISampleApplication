@@ -6,6 +6,7 @@ from typing import Optional
 from .base import BaseLLM
 from .kimi import KimiK2LLM
 from .openai_llm import OpenAILLM
+from .mock import MockLLM
 
 
 class LLMFactory:
@@ -22,6 +23,7 @@ class LLMFactory:
     _providers = {
         "kimi": KimiK2LLM,
         "openai": OpenAILLM,
+        "mock": MockLLM,
     }
 
     @classmethod

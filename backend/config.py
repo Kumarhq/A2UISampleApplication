@@ -57,5 +57,12 @@ def get_llm_config() -> dict:
             "base_url": None,
             "model": settings.openai_model,
         }
+    elif provider == "mock":
+        return {
+            "provider": "mock",
+            "api_key": "mock",
+            "base_url": None,
+            "model": "mock-llm-v1",
+        }
     else:
         raise ValueError(f"Unsupported LLM provider: {provider}")
