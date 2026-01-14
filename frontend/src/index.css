@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-color: #e65100;
+  --background: #fafafa;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--background);
+  margin: 0;
+  padding: 0;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #e65100;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #bf360c;
+}
+
+/* A2UI Component Styles */
+.a2ui-card {
+  @apply bg-white rounded-lg shadow-md overflow-hidden transition-shadow hover:shadow-lg;
+}
+
+.a2ui-button-primary {
+  @apply bg-primary-900 text-white px-4 py-2 rounded-md hover:bg-primary-800 transition-colors;
+}
+
+.a2ui-button-secondary {
+  @apply bg-gray-200 text-gray-800 px-4 py-2 rounded-md hover:bg-gray-300 transition-colors;
+}
+
+.a2ui-badge {
+  @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+}
+
+.a2ui-badge-default {
+  @apply bg-gray-100 text-gray-800;
+}
+
+.a2ui-badge-success {
+  @apply bg-green-100 text-green-800;
+}
+
+.a2ui-badge-warning {
+  @apply bg-yellow-100 text-yellow-800;
+}
+
+.a2ui-badge-error {
+  @apply bg-red-100 text-red-800;
+}
+
+/* Progress bar animation */
+.progress-bar {
+  @apply h-2 bg-gray-200 rounded-full overflow-hidden;
+}
+
+.progress-fill {
+  @apply h-full bg-primary-900 transition-all duration-500 ease-out;
+}
+
+/* Chat message styles */
+.chat-message {
+  @apply max-w-[80%] rounded-lg p-3 mb-2;
+}
+
+.chat-message-user {
+  @apply bg-primary-100 ml-auto;
+}
+
+.chat-message-assistant {
+  @apply bg-white border border-gray-200;
+}
+
+/* Loading animation */
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.loading-pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
